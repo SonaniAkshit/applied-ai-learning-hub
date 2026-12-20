@@ -1,0 +1,76 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments & package managers
+venv/
+.venv/
+env/
+ENV/
+.conda/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook & IPython
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.ipython/
+*.nbconvert.ipynb
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Data, models, weights & vector stores (keep small sample CSVs if needed)
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.gguf
+data/raw/
+datasets/
+models/
+checkpoints/
+runs/
+wandb/
+mlruns/
+chroma/
+faiss_index/
+
+# Logs & temporary artifacts
+*.log
+logs/
+tmp/
+temp/
+build/
+dist/
