@@ -1,3 +1,5 @@
+
+
 # SQL for Applied AI & Backend Engineering — Intermediate to Advanced Study Map
 
 This study map covers SQL beyond basic queries and CRUD operations, focusing on analytical querying, relational modeling, query performance, transactions, and database patterns used in backend and AI-enabled applications. It is structured as a clean reference roadmap for learners building production-ready systems.
